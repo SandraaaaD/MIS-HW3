@@ -19,7 +19,7 @@ samples, guidance on mobile development, and a full API reference.
 
 # Screenshots
 <img width="1917" height="975" alt="image" src="https://github.com/user-attachments/assets/09761347-2600-4226-84d8-be7a263d25e2" />
-<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/c0db9b46-633d-4e17-b089-4f71d1513b67" />
+<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/631155de-e3ad-4b3c-b107-8e3763e13d3b" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f38ca6e2-e165-4195-a2ce-4fb38383175a" />
 <img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/a7adbb49-8309-40a4-9056-f84b92510555" />
 <img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/8a591768-99f7-4e4b-82f0-4eb52f3cf950" />
